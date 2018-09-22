@@ -26,7 +26,7 @@
 
 ## Added global settings, severity and JS/TS per rule:
 
-![With Globals](./img/withglobals.png)
+![With Globals](./img/withglobals1.png)
 
 - ✅Handles rule navigation and filtering
 - ✅Handles live code visualization
