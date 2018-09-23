@@ -40,4 +40,5 @@
 
 ![wireframe1](./img/wireframe1.png)
 
-- Missing footer and something on the top right corner (go prev, go next)
+- Missing rule navigation
+- Missing footer
