@@ -39,3 +39,5 @@
 ## Sample 3 wireframed
 
 ![wireframe1](./img/wireframe1.png)
+
+- Missing footer
