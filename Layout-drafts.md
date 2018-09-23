@@ -35,3 +35,7 @@
 - ✅Handles global severity rules
 - ✅Handles rule specific to JS or TS
 - ✅Handles third party rule extension (tslint-react, tslint-recommended...)
+
+## Sample 3 wireframed
+
+![wireframe1](./img/wireframe1.png)
