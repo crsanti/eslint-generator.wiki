@@ -40,4 +40,4 @@
 
 ![wireframe1](./img/wireframe1.png)
 
-- Missing footer
+- Missing footer and something on the top right corner
